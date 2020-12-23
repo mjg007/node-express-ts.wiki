@@ -8,7 +8,7 @@ Ejecutar los siguientes comandos:
 2. npm add typescript -D
 3. npx tsc --init
 4. npm i ts-node (luego lo usamos en el package para iniciar "start": "ts-nodesrc/index.ts")
-5. npm i ts-node-dev (luego lo usamos en el package para iniciar "start": "ts-nodesrc/index.ts") reinicia siempre el servidor con los cambios
+5. npm i ts-node-dev (luego lo usamos en el package para iniciar "start": "ts-nodesrc/index.ts") reinicia siempre el servidor al guardar un cambio cambios
 6. npm install express
 7. npm install -D @types/express
 8. npm install -D @types/node
